@@ -1,0 +1,6 @@
+cd herbal-skin-july-promo
+git init
+git add .
+git commit -m "Herbal Skin July GWP promo animation"
+git remote add origin https://github.com/YOUR_USERNAME/herbal-skin-july-promo.git
+git push -u origin main
